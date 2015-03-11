@@ -2,4 +2,4 @@
 [[Research: Simulations|Bach to Simulations]]
 
 ===Following simulations have been run===
-# Colliding balls for StochKit and PDMMod
+# [[Comparison with StochKit|Colliding balls for StochKit and PDMMod]]
