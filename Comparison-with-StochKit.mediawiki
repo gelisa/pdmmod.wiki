@@ -1,3 +1,4 @@
 [[Home|Back Home]]<br \>
 [[Research: Simulations|Bach to Simulations]]
 
+[[figures/stochkit-pdmmod-fail.png]]
