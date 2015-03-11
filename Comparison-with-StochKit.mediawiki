@@ -1,5 +1,3 @@
 [[Home|Back Home]]<br \>
 [[Research: Simulations|Bach to Simulations]]
 
-===Following simulations have been run===
-# [[Comparison with StochKit|Colliding balls for StochKit and PDMMod]]
