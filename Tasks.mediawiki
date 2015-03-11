@@ -4,8 +4,8 @@
 #* Research parameter space systematical
 #** I need to make a script, which runs several simulations on cluster and on pc
 #** Make files which calculate average and st.deviation.
-# Make simulations which run up to "steady state" [[Stability??]]
-# How many simulations I need to run to get a small mistake in graphs which determine number of species in a steady state
+# Make simulations which run up to "steady state" 
+# How many simulations I need to run to get a small mistake in graphs which determine number of species in a steady state [[Stability??]]
 #Compare simulation with StochKit
 #* '''Accelerate our simulation, so that it doesn't look that bad (see [[Comparison with StochKit]])'''
 #Compare simulation with PDM
