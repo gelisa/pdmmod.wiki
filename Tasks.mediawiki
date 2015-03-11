@@ -7,5 +7,5 @@
 # Make simulations which run up to "steady state"
 # How many simulations I need to run to get a small mistake in graphs which determine number of species in a steady state
 #Compare simulation with StochKit
-#* '''Accelerate our simulation, so that it doesn't look that bad see [[Comparison with StochKit]]'''
+#* '''Accelerate our simulation, so that it doesn't look that bad (see [[Comparison with StochKit]])'''
 #Compare simulation with PDM
