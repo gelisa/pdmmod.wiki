@@ -1,4 +1,5 @@
 == 1 Administrative ==
+#[[Plan]]
 #[[Tasks]]
 #[[Bugs]]
 #[[Open Problems]]
