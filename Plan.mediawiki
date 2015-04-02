@@ -1,14 +1,15 @@
 === Next Step ===
-* gelisa: add existing figs to bullet points
-* abernatskiy: fix bug #1
+* ''gelisa'': add existing figs to bullet points
+* ''abernatskiy'': fix bug #1
 
 === 30.03.15-05.04.15 ===
-*gelisa
+*''gelisa''
 ** add existing figs to bullet points
 ** analyze required further work
-* abernatskiy: lots of other stuff this week, so perhaps nothing -- boooo /gelisa
+* ''abernatskiy''
+** lots of other stuff this week, so perhaps nothing -- boooo /gelisa
 ===06.04.15-12.04.15===
-* gelisa:
+* ''gelisa''
 ** there's an issue with StochKit: think about solution
 ** or think about an excuse
 
