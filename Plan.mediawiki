@@ -1,5 +1,5 @@
 === Next Step ===
-* '''gelisa''': analyze required further work
+* '''gelisa''': fix/test gcc on the cluster
 * '''abernatskiy''': See [[Tasks]]
 
 === 03.30-04.05 ===
