@@ -1,10 +1,9 @@
 === Next Step ===
-* ''gelisa'': add existing figs to bullet points
+* ''gelisa'': analyze required further work
 * ''abernatskiy'': fix bug #1
 
 === 30.03.15-05.04.15 ===
 *''gelisa''
-** add existing figs to bullet points
 ** analyze required further work
 * ''abernatskiy''
 ** lots of other stuff this week, so perhaps nothing -- boooo /gelisa
