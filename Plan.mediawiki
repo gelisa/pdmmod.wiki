@@ -4,6 +4,7 @@
 
 === 03.30-04.05 ===
 *'''gelisa'''
+** write cluster script for both StochKit and pdmmod
 ** Run StochKit and pdmmod for more species types
 * '''abernatskiy'''
 ** lots of other stuff this week, so perhaps nothing -- boooo /gelisa
