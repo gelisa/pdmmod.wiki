@@ -2,8 +2,8 @@
 ----
 # Fix Bug #1
 # Run StochKit and pdmmod for more species types
-# '''Accelerate our simulation, so that it doesn't look that bad (see [[Comparison with StochKit]])''' (!)
-#Compare simulation with PDM on our toy models (!)
+# '''Accelerate our simulation, so that it doesn't look that bad (see [[Comparison with StochKit]])''' 
+#Compare simulation with PDM on our toy models 
 # test our, pdm, stochkit on some realistic models, which reveal beauty of our algorithm.
 #make graphical representation of our algorithm
 # maybe UML also won't hurt for Supplementary
