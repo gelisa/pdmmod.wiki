@@ -2,14 +2,22 @@
 * '''gelisa''': analyze required further work
 * '''abernatskiy''': See [[Tasks]]
 
-=== 30.03.15-05.04.15 ===
+=== 03.30.15-04.05.15 ===
 *'''gelisa'''
 ** Run StochKit and pdmmod for more species types
 * '''abernatskiy'''
 ** lots of other stuff this week, so perhaps nothing -- boooo /gelisa
-===06.04.15-12.04.15===
+===04.06.15-04.12.15===
 * '''common'''
 ** fix bug #1
 ** there's an issue with StochKit: think about solution
 ** or think about an excuse
 ** Compare simulation with PDM on our toy models (!)
+** Bring results to the draft (0.1)
+
+=== 04.13-04.19 ===
+* '''common'''
+** continue working on acceleration to reduce pathetic feelings
+** make graphical representation of our algorithm
+** test our, pdm, stochkit on some realistic models, which reveal beauty of our algorithm.
+** ??
