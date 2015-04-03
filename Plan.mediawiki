@@ -1,15 +1,16 @@
 === Next Step ===
-* ''gelisa'': analyze required further work
-* ''abernatskiy'': fix bug #1
+* '''gelisa''': analyze required further work
+* '''abernatskiy''': See [[Tasks]]
 
 === 30.03.15-05.04.15 ===
-*''gelisa''
-** analyze required further work
-* ''abernatskiy''
+*'''gelisa'''
+** Run StochKit and pdmmod for more species types
+** Compare simulation with PDM on our toy models (!)
+* '''abernatskiy'''
 ** lots of other stuff this week, so perhaps nothing -- boooo /gelisa
 ===06.04.15-12.04.15===
-* ''gelisa''
+* '''common'''
+** fix bug #1
 ** there's an issue with StochKit: think about solution
 ** or think about an excuse
-
-*
+** Compare simulation with PDM on our toy models (!)
