@@ -14,7 +14,7 @@
 ** or think about an excuse
 ** Compare simulation with PDM on our toy models (!)
 ** Bring results to the draft (0.1)
-'''abernatskiy'''
+* '''abernatskiy'''
 ** fix bug #1
 === 04.13-04.19 ===
 * '''common'''
