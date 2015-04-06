@@ -2,13 +2,10 @@
 * '''gelisa''': fix/test gcc on the cluster
 * '''abernatskiy''': See [[Tasks]]
 
-=== 03.30-04.05 ===
+===04.06-04.12===
 *'''gelisa'''
 ** write cluster script for both StochKit and pdmmod
 ** Run StochKit and pdmmod for more species types
-* '''abernatskiy'''
-** lots of other stuff this week, so perhaps nothing -- boooo /gelisa
-===04.06-04.12===
 * '''common'''
 ** there's an issue with StochKit: think about solution
 ** or think about an excuse
