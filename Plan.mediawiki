@@ -6,13 +6,13 @@
 *'''gelisa'''
 ** write cluster script for both StochKit and pdmmod
 ** Run StochKit and pdmmod for more species types
+* '''abernatskiy'''
+** fix bug #1
 * '''common'''
 ** there's an issue with StochKit: think about solution
 ** or think about an excuse
 ** Compare simulation with PDM on our toy models (!)
 ** Bring results to the draft (0.1)
-* '''abernatskiy'''
-** fix bug #1
 === 04.13-04.19 ===
 * '''common'''
 ** continue working on acceleration to reduce pathetic feelings
