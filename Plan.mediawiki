@@ -1,5 +1,6 @@
 === Next Step ===
-* '''gelisa''': fix/test gcc on the cluster
+* '''gelisa''': fix/test gcc on the cluster ''in progress''
+** write cluster script for both StochKit and pdmmod
 * '''abernatskiy''': See [[Tasks]]
 
 ===04.06-04.12===
