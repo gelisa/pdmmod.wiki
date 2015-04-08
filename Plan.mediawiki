@@ -1,11 +1,12 @@
 === Next Step ===
-* '''gelisa''': fix/test gcc on the cluster ''in progress''
+* '''gelisa''': glibc problem on the cluster ''in progress''
 ** write cluster script for both StochKit and pdmmod
 * '''abernatskiy''': See [[Tasks]]
 
 ===04.06-04.12===
 *'''gelisa'''
-** write cluster script for both StochKit and pdmmod
+** write cluster script for StochKit 
+** test cluster script for pdmmod
 ** Run StochKit and pdmmod for more species types
 * '''abernatskiy'''
 ** fix bug #1
