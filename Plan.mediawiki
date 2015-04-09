@@ -1,13 +1,12 @@
 === Next Step ===
 * '''gelisa''': 
-** test cluster script for pdmmod
+** write cluster script for StochKit 
 * '''abernatskiy''': See [[Tasks]]
 
 ===04.06-04.12===
 *'''gelisa'''
-** write cluster script for StochKit 
-
 ** Run StochKit and pdmmod for more species types
+
 * '''abernatskiy'''
 ** fix bug #1
 * '''common'''
