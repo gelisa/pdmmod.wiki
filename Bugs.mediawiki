@@ -3,3 +3,4 @@
 # Output system skips a record on rare occasions. Observed with simulateTime
 # Parameters loader is in need of more logical dictionary handling
 # Gather default filenames in an easily accessible location
+# Unhandy output system, should be reloaded
