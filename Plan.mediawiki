@@ -1,6 +1,7 @@
 === Next Step ===
 * '''gelisa''': 
-** write cluster script for StochKit 
+** check relusts of stochKit run on cluster
+** change pdmmod runtimes for cluster for sim. obj
 * '''abernatskiy''': See [[Tasks]]
 
 ===04.06-04.12===
