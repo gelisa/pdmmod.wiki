@@ -1,12 +1,13 @@
 === Next Step ===
 * '''gelisa''': 
-** see results of cluster simulations
+** see results of cluster simulations for 006: model with deletions
+** Compare simulation with PDM on our toy models (!)
 * '''abernatskiy''': 
 ** pdmmod profiling
 
 ===04.13-04.19===
 *'''gelisa'''
-** Compare simulation with PDM on our toy models (!)
+
 ** Bring results to the draft (0.1)
 
 * '''abernatskiy'''
