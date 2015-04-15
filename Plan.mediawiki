@@ -3,7 +3,7 @@
 ** see results of cluster simulations for 006: model with deletions
 ** Compare simulation with PDM on our toy models (!)
 * '''abernatskiy''': 
-** pdmmod profiling
+** investigate PDM input format
 
 ===04.13-04.19===
 *'''gelisa'''
