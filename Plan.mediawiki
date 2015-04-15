@@ -1,15 +1,14 @@
 === Next Step ===
 * '''gelisa''': 
-** check relusts of stochKit run on cluster
-** change pdmmod runtimes for cluster for sim. obj
+** see results of cluster simulations
 * '''abernatskiy''': See [[Tasks]]
 
 ===04.06-04.12===
 *'''gelisa'''
-** Run StochKit and pdmmod for more species types
+
 
 * '''abernatskiy'''
-** fix bug #1
+
 * '''common'''
 ** there's an issue with StochKit: think about solution
 ** or think about an excuse
