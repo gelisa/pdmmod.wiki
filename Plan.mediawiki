@@ -5,15 +5,15 @@
 
 ===04.06-04.12===
 *'''gelisa'''
-
+** Compare simulation with PDM on our toy models (!)
+** Bring results to the draft (0.1)
 
 * '''abernatskiy'''
 
 * '''common'''
 ** there's an issue with StochKit: think about solution
 ** or think about an excuse
-** Compare simulation with PDM on our toy models (!)
-** Bring results to the draft (0.1)
+
 === 04.13-04.19 ===
 * '''common'''
 ** continue working on acceleration to reduce pathetic feelings
