@@ -4,7 +4,7 @@
 * '''abernatskiy''': 
 ** pdmmod profiling
 
-===04.06-04.12===
+===04.13-04.19===
 *'''gelisa'''
 ** Compare simulation with PDM on our toy models (!)
 ** Bring results to the draft (0.1)
@@ -13,10 +13,11 @@
 ** pdmmod profiling
 * '''common'''
 ** there's an issue with StochKit: think about solution or think about an excuse
+** make graphical representation of our algorithm
 
-=== 04.13-04.19 ===
+=== 04.20-04.26 ===
 * '''common'''
 ** continue working on acceleration to reduce pathetic feelings
-** make graphical representation of our algorithm
+
 ** test our, pdm, stochkit on some realistic models, which reveal beauty of our algorithm.
 ** ??
