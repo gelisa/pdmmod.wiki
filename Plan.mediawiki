@@ -10,7 +10,7 @@
 ** Bring results to the draft (0.1)
 
 * '''abernatskiy'''
-** pdmmod profiling
+** (?) pdmmod profiling
 * '''common'''
 ** there's an issue with StochKit: think about solution or think about an excuse
 ** make graphical representation of our algorithm
