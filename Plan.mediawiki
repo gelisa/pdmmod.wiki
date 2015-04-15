@@ -1,7 +1,8 @@
 === Next Step ===
 * '''gelisa''': 
 ** see results of cluster simulations
-* '''abernatskiy''': See [[Tasks]]
+* '''abernatskiy''': 
+** pdmmod profiling
 
 ===04.06-04.12===
 *'''gelisa'''
@@ -9,7 +10,7 @@
 ** Bring results to the draft (0.1)
 
 * '''abernatskiy'''
-
+** pdmmod profiling
 * '''common'''
 ** there's an issue with StochKit: think about solution or think about an excuse
 
