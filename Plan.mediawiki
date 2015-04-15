@@ -12,7 +12,7 @@
 
 * '''common'''
 ** there's an issue with StochKit: think about solution
-** or think about an excuse
+or think about an excuse
 
 === 04.13-04.19 ===
 * '''common'''
