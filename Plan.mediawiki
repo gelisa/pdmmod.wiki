@@ -3,6 +3,7 @@
 ** see results of cluster simulations for 006: model with deletions
 ** Compare simulation with PDM on our toy models (!)
 * '''abernatskiy''': 
+** pleas fix. it's fast. https://github.com/abernatskiy/pdmmod/issues/1
 ** investigate PDM input format
 
 ===04.13-04.19===
