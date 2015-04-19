@@ -5,6 +5,8 @@
 * '''abernatskiy''': 
 ** please fix. it's fast. https://github.com/abernatskiy/pdmmod/issues/1
 ** investigate PDM input format
+** fix parameter dictionaris
+** 
 
 ===04.13-04.19===
 *'''gelisa'''
