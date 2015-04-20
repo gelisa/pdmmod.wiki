@@ -1,6 +1,5 @@
 === Next Step ===
 * '''gelisa''': 
-** Compare simulation with PDM on our toy models (!)
 ** Bring results of balls and transformers to the draft
 * '''abernatskiy''': 
 ** please fix. it's fast. https://github.com/abernatskiy/pdmmod/issues/1
