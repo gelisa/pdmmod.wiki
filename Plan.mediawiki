@@ -1,28 +1,29 @@
 === Next Step ===
 * '''gelisa''': 
-** see results of cluster simulations for 006: model with deletions
 ** Compare simulation with PDM on our toy models (!)
+** Bring results of balls and transformers to the draft
 * '''abernatskiy''': 
 ** please fix. it's fast. https://github.com/abernatskiy/pdmmod/issues/1
 ** investigate PDM input format
 ** fix parameter dictionaris
-** weird graphs
+** add bugs to the tracker
 
-===04.13-04.19===
+===04.19-04.25===
 *'''gelisa'''
 
-** Bring results to the draft (0.1)
+
 
 * '''abernatskiy'''
 ** (?) pdmmod profiling
 * '''common'''
 ** there's an issue with StochKit: think about solution or think about an excuse
 ** make graphical representation of our algorithm
-
-=== 04.20-04.26 ===
-* '''common'''
 ** run simulations of colliding growing particles, but cancel deletions
 *** make infinetely long living species
 
 ** test our, pdm, stochkit on some realistic models, which reveal beauty of our algorithm.
 ** ??
+
+=== 04.26-05.02 ===
+* '''common'''
+
