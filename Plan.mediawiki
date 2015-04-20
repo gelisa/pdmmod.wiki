@@ -10,13 +10,12 @@
 
 ===04.19-04.25===
 *'''gelisa'''
-
+** write PDM for balls and transformers
 
 
 * '''abernatskiy'''
 ** (?) pdmmod profiling
 * '''common'''
-** there's an issue with StochKit: think about solution or think about an excuse
 ** make graphical representation of our algorithm
 ** run simulations of colliding growing particles, but cancel deletions
 *** make infinetely long living species
