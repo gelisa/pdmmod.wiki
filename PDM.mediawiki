@@ -3,4 +3,7 @@
 * http://mosaic.mpi-cbg.de/pSSALib/pSSAlib.html - Installation and tutorial
 
 ===Additional software===
-*'''SBML'''
+* '''SBML'''
+** Installation on Arch
+** Installation on Gentoo
+
