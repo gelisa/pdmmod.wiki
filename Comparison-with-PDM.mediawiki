@@ -1,9 +1,20 @@
 ===Download site===
 * http://mosaic.mpi-cbg.de/?q=downloads/stochastic_chemical_net - main page of the producing group
 * http://mosaic.mpi-cbg.de/pSSALib/pSSAlib.html - Installation and tutorial
+Prior to installation upgrade GSL to >=1.5
 
 ===Additional software===
 * '''SBML'''
 ** Installation on Arch
 ** Installation on Gentoo
+Download http://sourceforge.net/projects/sbml/files/libsbml/5.11.4/stable/libSBML-5.11.4-core-plus-packages-src.tar.gz/download, unpack and follow the instructions in README.txt. Set a desirable prefix in cmake-gui.
 
+To get the compiler to see headers and libraries, make symlinks at /usr/local:
+
+# ln -s /storage/packages/libsbml/lib/libsbml.so /usr/local/lib/libsbml.so
+# ln -s /storage/packages/libsbml/lib/libsbml.so.5 /usr/local/lib/libsbml.so.5 # perhaps unnecessary
+# ln -s /storage/packages/libsbml/lib/libsbml.so.5.11.4 /usr/local/lib/libsbml.so.5.11.4 # perhaps unnecessary
+# mkdir /usr/local/include
+# ln -s /storage/packages/libsbml/include/sbml /usr/local/include/sbml
+
+Here, /storage/packages/libsbml is the prefix mentioned above.
