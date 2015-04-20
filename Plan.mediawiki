@@ -21,7 +21,8 @@
 
 === 04.20-04.26 ===
 * '''common'''
-** continue working on acceleration to reduce pathetic feelings
+** run simulations of colliding growing particles, but cancel deletions
+*** make infinetely long living species
 
 ** test our, pdm, stochkit on some realistic models, which reveal beauty of our algorithm.
 ** ??
