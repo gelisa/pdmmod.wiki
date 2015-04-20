@@ -9,7 +9,9 @@
 
 ===04.19-04.25===
 *'''gelisa'''
-** write PDM for balls and transformers
+** Compare simulation with PDM on our toy models (!)
+*** write PDM for balls and transformers
+*** run both
 
 
 * '''abernatskiy'''
