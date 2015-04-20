@@ -2,4 +2,4 @@
 ----
 ===Following simulations have been run===
 # [[Comparison with StochKit|Colliding balls for StochKit and PDMMod]]
-# [[PDM|Comparison with PDM]]
+# [[Comparison with PDM|Comparison with PDM]]
