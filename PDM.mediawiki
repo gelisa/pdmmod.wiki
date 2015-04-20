@@ -1,6 +1,6 @@
 ===Download site===
-http://mosaic.mpi-cbg.de/?q=downloads/stochastic_chemical_net - main page of the producing group
-http://mosaic.mpi-cbg.de/pSSALib/pSSAlib.html - Installation and tutorial
+* http://mosaic.mpi-cbg.de/?q=downloads/stochastic_chemical_net - main page of the producing group
+* http://mosaic.mpi-cbg.de/pSSALib/pSSAlib.html - Installation and tutorial
 
 ===Additional software===
-*'''SBML'''*
+*'''SBML'''
