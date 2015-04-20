@@ -4,6 +4,7 @@
 #[[Bugs]]
 #[[Open Problems]]
 #[[Random Ideas]]
+#[[Article components]]
 
 == 2 Primary sources ==
 #[[Literature: Theory]]
