@@ -1,0 +1,6 @@
+[[Home]]
+* For transformers (growing two-valued species) model compare with StockKit and PDM
+* Plot of the total number of species ever present and actual number of species vs time.
+* For introduction: Existing problems in modeling of reaction, e.g. binary polymerization with its explosion of specie number.
+* For examples: Real life problem solution, e.g. branching polymerization.
+* For examples: Replicate some existing results.
