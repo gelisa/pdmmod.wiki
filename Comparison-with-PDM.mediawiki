@@ -1,7 +1,9 @@
 ===Download site===
 * http://mosaic.mpi-cbg.de/?q=downloads/stochastic_chemical_net - main page of the producing group
 * http://mosaic.mpi-cbg.de/pSSALib/pSSAlib.html - Installation and tutorial
-Prior to installation upgrade GSL to >=1.5
+Prior to installation upgrade GSL to >=1.5. When you're done installing libsbml (see below), ./configure should work fine. It supports --prefix=<installation_dir> option, but it only installs libs and headers into installation_dir, not executables.
+
+The executable of particular interest is called "pssa" and is located at pssa_cli/. It runs PDM/Gillespie/sPDM.. on sbmls like the ones stored at pssa/example/sbml/ in the present repository. For that it requires a config file like the pssa/example/config.cfg.
 
 ===Additional software===
 * '''SBML'''
