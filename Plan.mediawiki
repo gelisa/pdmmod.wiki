@@ -1,6 +1,6 @@
 === Next Step ===
 * '''gelisa''': 
-** Bring results of balls and transformers to the draft
+** write PDM for balls and transformers
 * '''abernatskiy''': 
 ** please fix. it's fast. https://github.com/abernatskiy/pdmmod/issues/1
 ** investigate PDM input format
@@ -10,7 +10,7 @@
 ===04.19-04.25===
 *'''gelisa'''
 ** Compare simulation with PDM on our toy models (!)
-*** write PDM for balls and transformers
+
 *** run both
 
 
