@@ -20,3 +20,6 @@ To get the compiler to see headers and libraries, make symlinks at /usr/local:
 # ln -s /storage/packages/libsbml/include/sbml /usr/local/include/sbml
 
 Here, /storage/packages/libsbml is the prefix mentioned above.
+
+===Tweaking===
+Main loop is located at libpssa-1.0.0RC/libpssa/src/PSSA.cpp on lines 394-425, in function (pssalib::)PSSA::doSampleLoop. 
