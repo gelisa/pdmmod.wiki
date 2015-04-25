@@ -27,4 +27,4 @@ Main loop is located at libpssa-1.0.0RC/libpssa/src/PSSA.cpp on lines 394-425, i
 Currently (6cf0bfd220c32f4358ec60b693545cba96054f3b) there is a hardcoded cutoff at 5000 reactions. It can be changed at line 396 of PSSA.cpp.
 
 ===Time measurements===
-pssa keeps a record of time per reaction if "mode = stat" is in config. The record is located at \<outputDir\>/PDM/\<numTrajectories\>/PSSA_probability_timing.txt.
+pssa keeps a record of time per reaction if "mode = stat" is in config. The record is located at [outputDir]/PDM/[numTrajectories]/PSSA_probability_timing.txt.
