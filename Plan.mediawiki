@@ -2,8 +2,6 @@
 * '''gelisa''': 
 ** write PDM for balls and transformers
 * '''abernatskiy''': 
-** please fix. it's fast. https://github.com/abernatskiy/pdmmod/issues/1
-** add timer to PDM code
 ** fix parameter dictionaris
 ** add bugs to the tracker
 
