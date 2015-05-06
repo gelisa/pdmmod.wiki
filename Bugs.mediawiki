@@ -1,4 +1,0 @@
-[[Home|Back to home page]]
-----
-# Unhandy output system, should be reloaded
-# Move all issues to the issues section of the repo
