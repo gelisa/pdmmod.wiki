@@ -11,9 +11,6 @@
 
 *** run both
 
-
-* '''abernatskiy'''
-** (?) pdmmod profiling
 * '''common'''
 ** make graphical representation of our algorithm
 ** run simulations of colliding growing particles, but cancel deletions
