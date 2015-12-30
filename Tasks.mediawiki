@@ -1,5 +1,8 @@
 [[Home|Back to home page]]
 ----
+# Make a nice Gillespie, PDM,PDMmod data structure representation
+----
+Remember what they are about
 # Run StochKit and pdmmod for more species types
 # '''Accelerate our simulation, so that it doesn't look that bad (see [[Comparison with StochKit]])''' 
 #Compare simulation with PDM on our toy models 
